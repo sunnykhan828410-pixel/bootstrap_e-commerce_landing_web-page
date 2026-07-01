@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bootstrap Navbar</title>
+        <link rel="stylesheet"
+            href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+
+        <style>
+        .category-card {
+            border-radius: 10px;
+            background-color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s;
+            cursor: pointer;
+            text-decoration: none;
+            color: #000000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .category-card:hover {
+            box-shadow: 0 8px 13px rgba(136, 0, 255, 0.3);
+        }
+
+        .icon-box {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+    </head>
+
+    <body>
+        <div class="bg-secondary bg-opacity-50">
+            <div>
+                <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 sticky-top">
+                    <div class="container shop-container">
+                        <a class="navbar-brand fw-bold" href="#">
+                            <img src="Logo.jpg" alt="logoImage"
+                                style="width: 70px; height: 75px">ELITE STUDIOS
+                        </a>
+
+                        <button class="navbar-toggler" type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#mainNavbar"
+                            aria-controls="mainNavbar" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse gap-4"
+                            id="mainNavbar">
+
+                            <form
+                                class="d-flex flex-grow-1 mx-lg-5 my-3 my-lg-0"
+                                role="search">
+                                <input class="form-control search-input"
+                                    type="search"
+                                    placeholder="Search products..."
+                                    aria-label="Search products">
+                                <button class="btn btn-warning search-btn ms-2"
+                                    type="submit">Search</button>
+                            </form>
+
+                            <ul
+                                class="navbar-nav ms-lg-auto align-items-lg-center">
+                                <li class="nav-item"><a class="nav-link"
+                                        href="#">Home</a></li>
+                                <li class="nav-item"><a class="nav-link"
+                                        href="#">Deals</a></li>
+                                <li class="nav-item"><a class="nav-link"
+                                        href="#">Cart</a></li>
+                                <li class="nav-item"><a class="nav-link"
+                                        href="#">Login</a></li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="container">
+                <div class="row g-4 my-2">
+                    <div
+                        class="container d-inline-block position-relative col-lg-8">
+                        <img
+                            src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bXVzaWMlMjBzdHVkaW8lMjBnZWFyfGVufDB8fDB8fHww"
+                            alt="Sale banner" class="img-fluid rounded"
+                            style="width:100%; height:auto;">
+                        <div
+                            class="text-center text-white h1 position-absolute bottom-0 start-50 translate-middle">Big
+                            Sale 50% Off</div>
+                    </div>
+
+                    <div
+                        class="container col-lg-4 bg-dark text-white p-3 rounded">
+                        <h2>Today's Deal</h2>
+                        <p>Extra discounts on electronics and gadgets.</p>
+                        <a class="btn btn-warning w-100" href="#">Shop Now</a>
+                    </div>
+                </div>
+
+                <div class="content-section">
+                    <h2 class="section-title my-3">Shop by Category</h2>
+
+                    <div class="row">
+                        <div class="col">
+                            <a class="category-card"
+                                href="#"><span>📱</span>Mobile</a>
+                        </div>
+                        <div class="col">
+                            <a class="category-card"
+                                href="#"><span>💻</span>Laptop</a>
+                        </div>
+                        <div class="col">
+                            <a class="category-card"
+                                href="#"><span>🎧</span>Audio</a>
+                        </div>
+                        <div class="col">
+                            <a class="category-card"
+                                href="#"><span>⌚</span>Smart
+                                Watch</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div>
+                    <h2 class="section-title mt-5 mb-3">Featured Products</h2>
+                    <div class="row g-4">
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="card product-card h-100">
+                                <img
+                                    src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aGVhZHBob25lc3xlbnwwfHwwfHx8MA%3D%3D"
+                                    class="card-img-top" alt="Headphones">
+                                <div class="card-body">
+                                    <h3 class="product-title">Headphones</h3>
+                                    <p class="product-price">$59</p>
+                                    <a href="#"
+                                        class="btn btn-primary w-100">Add to
+                                        Cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="card product-card h-100">
+                                <img
+                                    src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c21hcnQlMjB3YXRjaHxlbnwwfHwwfHx8MA%3D%3D"
+                                    class="card-img-top" alt="Smart Watch">
+                                <div class="card-body">
+                                    <h3 class="product-title">Smart Watch</h3>
+                                    <p class="product-price">$79</p>
+                                    <a href="#"
+                                        class="btn btn-primary w-100">Add to
+                                        Cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="card product-card h-100">
+                                <img
+                                    src="https://media.istockphoto.com/id/924827878/photo/bluetooth-speaker-isolated-on-white-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=ojPL4dBIyFYMew9mVV8eQ2zi2cJNSSt_3CNywq5f1ks="
+                                    class="card-img-top" alt="Speaker">
+                                <div class="card-body">
+                                    <h3 class="product-title">Speaker</h3>
+                                    <p class="product-price">$39</p>
+                                    <a href="#"
+                                        class="btn btn-primary w-100">Add to
+                                        Cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6 col-lg-3">
+                            <div class="card product-card h-100">
+                                <img
+                                    src="https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2FtZXJhfGVufDB8fDB8fHww"
+                                    class="card-img-top" alt="Camera">
+                                <div class="card-body">
+                                    <h3 class="product-title">Camera</h3>
+                                    <p class="product-price">$199</p>
+                                    <a href="#"
+                                        class="btn btn-primary w-100">Add to
+                                        Cart</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="bg-dark text-white text-center p-3">
+            <p class="mb-0">© 2026 ELITEstudios. All rights reserved.</p>
+        </footer>
+
+        <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+</html>
